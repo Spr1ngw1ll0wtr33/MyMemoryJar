@@ -4,7 +4,7 @@
    Do NOT clear the site data in Chrome: Garden Diary and Boundaries share this
    web address, and clearing it would wipe their data too. */
 
-var CACHE = 'memory-jar-v24';
+var CACHE = 'memory-jar-v25';
 
 var FILES = [
   './',
