@@ -1,6 +1,7 @@
 {
   "name": "Memory Jar",
   "short_name": "Memory Jar",
+  "id": "/MyMemoryJar/",
   "description": "A private place to keep a daily thought.",
   "start_url": "./",
   "scope": "./",
